@@ -1,67 +1,61 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Story - Windows App</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #10121c;
-      color: white;
-      text-align: center;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    main {
-      max-width: 520px;
-      width: 100%;
-      padding: 42px 24px;
-      background: #1b1e2c;
-      border: 1px solid #303448;
-      border-radius: 22px;
-    }
-    .logo {
-      width: 76px;
-      height: 76px;
-      margin: auto auto 20px;
-      display: grid;
-      place-items: center;
-      border-radius: 20px;
-      background: #7865f5;
-      font-size: 38px;
-      font-weight: bold;
-    }
-    h1 { font-size: 42px; margin: 0 0 12px; }
-    p { color: #b8bdce; line-height: 1.6; }
-    .download {
-      display: inline-block;
-      margin-top: 22px;
-      padding: 16px 28px;
-      border-radius: 12px;
-      background: #7865f5;
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .download:hover { background: #6652e5; }
-    small { display: block; margin-top: 22px; color: #9298ad; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STORY — The Art of Creating</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#100e12;color:#f5eee5;font-family:Georgia,serif}
+header{padding:25px 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #302831}
+.brand{display:flex;align-items:center;gap:13px}
+.logo{width:48px;height:48px;border:1px solid #c5a36b;border-radius:50%;display:grid;place-items:center;color:#d8b77e;font-size:31px;font-style:italic}
+.brand-name{font-size:29px;letter-spacing:4px}
+.header-note{color:#b9a995;font:11px Arial;letter-spacing:2px}
+main{max-width:1000px;margin:85px auto;padding:25px;text-align:center}
+.eyebrow{color:#c5a36b;font:12px Arial;letter-spacing:5px}
+h1{font-size:clamp(48px,9vw,88px);font-weight:normal;line-height:1.08;margin:25px 0}
+h1 span{color:#c5a36b;font-style:italic}
+.intro{color:#b9aca0;font:16px/1.9 Arial;max-width:590px;margin:auto}
+.download{display:inline-block;margin:35px 0 14px;padding:17px 34px;border:1px solid #c5a36b;color:#171219;background:#c5a36b;text-decoration:none;font: bold 13px Arial;letter-spacing:2px}
+.download:hover{background:#e0c28e}
+.note{color:#94877d;font:12px Arial}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:85px;text-align:left}
+.feature{padding:27px;border:1px solid #342b32;background:#19151b}
+.feature h3{font-weight:normal;color:#d8b77e;font-size:21px}
+.feature p{color:#b9aca0;font:13px/1.8 Arial}
+footer{border-top:1px solid #302831;text-align:center;padding:30px;color:#94877d;font:11px Arial;letter-spacing:2px}
+</style>
 </head>
 <body>
-  <main>
-    <div class="logo">S</div>
-    <h1>Story</h1>
-    <p>Your simple Windows desktop writing assistant.</p>
-    <p>Download Story for your Windows computer.</p>
-    <a class="download" href="Story.exe">Download for Windows</a>
-    <small>Windows desktop application</small>
-  </main>
+<header>
+ <div class="brand">
+  <div class="logo">S</div>
+  <div class="brand-name">STORY</div>
+ </div>
+ <div class="header-note">WINDOWS EDITION</div>
+</header>
+<main>
+ <div class="eyebrow">THE ART OF CREATING</div>
+ <h1>Ideas deserve<br><span>beautiful stories.</span></h1>
+ <p class="intro">Meet Story, your Windows desktop writing assistant. A simple space designed to help you create and save documents with ease.</p>
+ <a class="download" href="Story.exe" download>↓ &nbsp; DOWNLOAD STORY</a>
+ <p class="note">WINDOWS DESKTOP APPLICATION · VERSION 1.0</p>
+ <section class="features">
+  <div class="feature">
+   <h3>01 — Create</h3>
+   <p>Turn your ideas into written content through a straightforward desktop interface.</p>
+  </div>
+  <div class="feature">
+   <h3>02 — Save</h3>
+   <p>Keep your generated documents saved on your computer.</p>
+  </div>
+  <div class="feature">
+   <h3>03 — Enjoy</h3>
+   <p>Use Story on a compatible Windows computer whenever you need it.</p>
+  </div>
+ </section>
+</main>
+<footer>© 2026 STORY · ALL RIGHTS RESERVED</footer>
 </body>
 </html>
